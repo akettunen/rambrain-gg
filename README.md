@@ -1,6 +1,7 @@
 # ramoled-gg
 
 # Preview
+This is what the program does to your OLED screen
 ```
 RAM 52% 16.1/31
 ########--------
