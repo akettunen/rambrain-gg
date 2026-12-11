@@ -17,7 +17,7 @@ Copy & paste this to your PowerShell if you want the program to open when your m
 ```
 $script  = "C:\Users\Path\Path\sup.pyw"
 $pythonw = (Get-Command pythonw.exe).Source
-$lnk = Join-Path ([Environment]::GetFolderPath("Startup")) "RAM_OLED.lnk"
+$lnk = Join-Path ([Environment]::GetFolderPath("Startup")) "RAMOLED.lnk"
 $sc = (New-Object -ComObject WScript.Shell).CreateShortcut($lnk)
 $sc.TargetPath       = $pythonw
 $sc.Arguments        = "`"$script`""
@@ -27,7 +27,7 @@ $sc.Save()
 
 Remove from startup folder
 ```
-Remove-Item "$([Environment]::GetFolderPath('Startup'))\RAM_OLED.lnk"
+Remove-Item "$([Environment]::GetFolderPath('Startup'))\RAMOLED.lnk"
 ```
 
 Test after installation without the program in to the startup folder
