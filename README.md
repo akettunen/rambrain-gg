@@ -1,2 +1,31 @@
 # ramoled-gg
-a program meant for SteelSeries keyboards that have a OLED screen on them. 
+
+# Installation
+
+Install requests & psutil
+´´´
+pip install requests psutil
+´´´
+
+Copy & paste this to your PowerShell if you want the program to open when your machine boots
+´´´
+$script  = "C:\Users\Path\Path\sup.pyw"
+$pythonw = (Get-Command pythonw.exe).Source
+$lnk = Join-Path ([Environment]::GetFolderPath("Startup")) "RAM_OLED.lnk"
+
+$sc = (New-Object -ComObject WScript.Shell).CreateShortcut($lnk)
+$sc.TargetPath       = $pythonw
+$sc.Arguments        = "`"$script`""
+$sc.WorkingDirectory = Split-Path $script
+$sc.Save()
+´´´
+
+Remove from startup folder
+´´´
+Remove-Item "$([Environment]::GetFolderPath('Startup'))\RAM_OLED.lnk"
+´´´
+
+Test after installation without the program in to the startup folder
+´´´
+Start-Process pythonw.exe -ArgumentList "`"C:\Users\Path\Path\sup.pyw`""
+´´´
