@@ -15,6 +15,18 @@ Install requests & psutil
 pip install requests psutil
 ```
 
+Install and test
+```
+git clone https://github.com/akettunen/ram-oled-gg.git
+cd ram-oled-gg
+python3 main.py
+```
+
+Other way to test after installation
+```
+Start-Process pythonw.exe -ArgumentList "`"C:\Users\Path\Path\sup.pyw`""
+```
+
 Copy & paste this to your PowerShell if you want the program to open when your machine boots
 ```
 $script  = "C:\Users\Path\Path\sup.pyw"
@@ -30,11 +42,6 @@ $sc.Save()
 Remove from startup folder
 ```
 Remove-Item "$([Environment]::GetFolderPath('Startup'))\RAMOLED.lnk"
-```
-
-Test after installation without the program in to the startup folder
-```
-Start-Process pythonw.exe -ArgumentList "`"C:\Users\Path\Path\sup.pyw`""
 ```
 
 ### COPYRIGHT (C) akettunen 2026
