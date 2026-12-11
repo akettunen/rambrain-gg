@@ -34,3 +34,6 @@ Test after installation without the program in to the startup folder
 ```
 Start-Process pythonw.exe -ArgumentList "`"C:\Users\Path\Path\sup.pyw`""
 ```
+
+### COPYRIGHT (C) akettunen 2026
++ [Licence](https://github.com/akettunen/ram-oled-gg/blob/main/LICENSE)
