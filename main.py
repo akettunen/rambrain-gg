@@ -1,3 +1,4 @@
+# COPYRIGHT (C) akettunen 2026
 import json, os, sys, time, requests, psutil
 
 display = "RAM_USG"
