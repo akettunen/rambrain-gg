@@ -1,4 +1,4 @@
-# ramoled-gg
+# ram-oled-gg
 
 # Preview
 This is what the program does to your OLED screen
