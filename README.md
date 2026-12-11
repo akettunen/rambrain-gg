@@ -1,7 +1,12 @@
 # ramoled-gg
 
-# Installation
+# Preview
+```
+RAM 52% 16.1/31
+########--------
+```
 
+# Installation
 Install requests & psutil
 ```
 pip install requests psutil
