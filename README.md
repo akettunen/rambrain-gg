@@ -1,9 +1,13 @@
 # ram-oled-gg
-unfortunately Windows is the only supported system for now :(
 > [!IMPORTANT]
 > **PROJECT IN ACTIVE DEVELOPMENT! Bugs to be expected...**
 >
 > If you encounter a bug, please report it here: [Issues](https://github.com/akettunen/ram-oled-gg/issues)
+
+# Supported
++ [Windows](http://windows.com/)
++ [MacOS](https://apple.com/macos)
++ [Linux](https://en.wikipedia.org/wiki/Linux) is a big question mark
 
 # Preview
 This is what the program does to your OLED screen
