@@ -6,7 +6,6 @@
 
 # Supported
 + [Windows](http://windows.com/)
-+ [MacOS](https://apple.com/macos) should work with [SteelSeries GG](https://steelseries.com/gg) app...
 
 # Preview
 This is what the program does to your OLED screen
@@ -15,7 +14,7 @@ RAM 52% 16.1/31
 ########--------
                 
 ```
-<img width="720" height="540" alt="preview" src="https://github.com/user-attachments/assets/d6b567a6-7d13-46bc-b0e3-574ed9ba96a2" />
+<img width="720" height="540" alt="preview" src="https://github.com/akettunen/rambrain-gg/blob/main/preview.png?raw=true" />
 
 # Requirments & Installation
 Requirments: [Python](https://www.python.org/), [requests](https://pypi.org/project/requests/), [psutil](https://pypi.org/project/psutil/), [Git](https://git-scm.com/install/windows)
