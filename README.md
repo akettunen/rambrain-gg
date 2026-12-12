@@ -2,6 +2,7 @@
 unfortunately Windows is the only supported system for now :(
 > [!IMPORTANT]
 > **PROJECT UNDER ACTIVE DEVELOPMENT! Bugs expected...**
+> 
 > If you counter a bug please report it here: [Issues](https://github.com/akettunen/ram-oled-gg/issues)
 
 # Preview
