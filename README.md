@@ -6,6 +6,11 @@
 
 # Supported
 + [Windows](http://windows.com/)
+  + ### Keyboards
+    + Apex 5
+    + Apex 7 / 7 TKL
+    + Apex Pro / Pro TKL
+    + Apex Pro 2023 / Pro TKL 2023
 
 # Preview
 This is what the program does to your OLED screen
