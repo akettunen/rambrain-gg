@@ -37,12 +37,12 @@ while True:
                 cwd=HERE,
                 creationflags=subprocess.CREATE_NO_WINDOW,
             )
-            logging.info("GG detected, started RAM monitor (pid %s)", proc.pid)
+            logging.info("GG detected, started RamBrain (pid %s)", proc.pid)
 
         elif not running and proc is not None:
             if proc.poll() is None:
                 proc.terminate()
-            logging.info("GG closed, stopped RAM monitor")
+            logging.info("GG closed, stopped RamBrain")
             proc = None
 
     except Exception as e:
