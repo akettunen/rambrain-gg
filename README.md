@@ -2,7 +2,7 @@
 > [!IMPORTANT]
 > **PROJECT IN ACTIVE DEVELOPMENT! Bugs to be expected...**
 >
-> If you encounter a bug, please report it here: [Issues](https://github.com/akettunen/ram-oled-gg/issues)
+> If you encounter a bug, please report it here: [Issues](https://github.com/akettunen/rambrain-gg/issues)
 
 # Supported
 + [Windows](http://windows.com/)
@@ -36,9 +36,9 @@ winget install --id Git.Git -e --source winget
 
 Install and test
 ```
-git clone https://github.com/akettunen/ram-oled-gg.git
-cd ram-oled-gg
-python3 main.py
+git clone https://github.com/akettunen/rambrain-gg.git
+cd rambrain-gg
+.\main.py
 ```
 
 Other way to test after installation
@@ -50,7 +50,7 @@ Copy & paste this to your PowerShell if you want the program to open when your m
 ```
 $script  = "C:\Users\Path\Path\sup.pyw"
 $pythonw = (Get-Command pythonw.exe).Source
-$lnk = Join-Path ([Environment]::GetFolderPath("Startup")) "RAMOLED.lnk"
+$lnk = Join-Path ([Environment]::GetFolderPath("Startup")) "RAMBRAIN.lnk"
 $sc = (New-Object -ComObject WScript.Shell).CreateShortcut($lnk)
 $sc.TargetPath       = $pythonw
 $sc.Arguments        = "`"$script`""
@@ -60,8 +60,8 @@ $sc.Save()
 
 Remove from startup folder
 ```
-Remove-Item "$([Environment]::GetFolderPath('Startup'))\RAMOLED.lnk"
+Remove-Item "$([Environment]::GetFolderPath('Startup'))\RAMBRAIN.lnk"
 ```
 
 ### COPYRIGHT (C) akettunen 2026
-+ [Licence](https://github.com/akettunen/ram-oled-gg/blob/main/LICENSE)
++ [Licence](https://github.com/akettunen/rambrain-gg/blob/main/LICENSE)
