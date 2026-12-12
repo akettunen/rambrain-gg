@@ -1,6 +1,6 @@
 # rambrain-gg
 > [!IMPORTANT]
-> **PROJECT IN ACTIVE DEVELOPMENT! Bugs to be expected...**
+> **PROJECT IN DEVELOPMENT! Bugs to be expected...**
 >
 > If you encounter a bug, please report it here: [Issues](https://github.com/akettunen/rambrain-gg/issues)
 
