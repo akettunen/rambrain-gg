@@ -1,4 +1,4 @@
-# ram-oled-gg
+# rambrain-gg
 > [!IMPORTANT]
 > **PROJECT IN ACTIVE DEVELOPMENT! Bugs to be expected...**
 >
