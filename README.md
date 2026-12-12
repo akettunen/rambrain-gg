@@ -7,7 +7,7 @@
 # Supported
 + [Windows](http://windows.com/)
 + [MacOS](https://apple.com/macos)
-+ [Linux](https://en.wikipedia.org/wiki/Linux) is a big question mark
++ **[Linux](https://en.wikipedia.org/wiki/Linux) no offical support!**
 
 # Preview
 This is what the program does to your OLED screen
