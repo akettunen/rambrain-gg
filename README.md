@@ -19,7 +19,7 @@ RAM 52% 16.1/31
 # Requirments, Installation, Updating
 Requirments: [Python](https://www.python.org/), [requests](https://pypi.org/project/requests/), [psutil](https://pypi.org/project/psutil/), [Git](https://git-scm.com/install/windows)
 
-Install [Python](https://www.python.org/) using winget:'
+Install [Python](https://www.python.org/) using winget:
 ```
 winget install Python.Python.3.13
 ```
