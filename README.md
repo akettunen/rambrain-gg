@@ -8,7 +8,7 @@ RAM 52% 16.1/31
 ########--------
                 
 ```
-<img width="2880" height="2160" alt="preview" src="https://github.com/user-attachments/assets/d6b567a6-7d13-46bc-b0e3-574ed9ba96a2" />
+<img width="720" height="540" alt="preview" src="https://github.com/user-attachments/assets/d6b567a6-7d13-46bc-b0e3-574ed9ba96a2" />
 
 # Installation
 Install requests & psutil
