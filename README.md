@@ -7,10 +7,9 @@
 # Supported
 + [Windows](http://windows.com/)
   + ### Keyboards
-    + Apex 5
-    + Apex 7 / 7 TKL
-    + Apex Pro / Pro TKL
-    + Apex Pro 2023 / Pro TKL 2023
+    + [Apex 5](https://steelseries.com/gaming-keyboards/apex-5)
+    + [Apex 7 / 7 TKL](https://steelseries.com/gaming-keyboards/apex-7?keyboardSize=tkl&switchType=red-qx2-mechanical&keyboardLanguage=english&color=black)
+    + [Apex Pro 2023 / Pro TKL 2023](https://steelseries.com/gaming-keyboards/apex-pro-2023) **Tested**
 
 # Preview
 This is what the program does to your OLED screen
