@@ -1,8 +1,7 @@
 # ram-oled-gg
 unfortunately Windows is the only supported system for now :(
 > [!IMPORTANT]
-> STATUS: Broken
-> WIP
+> **PROJECT UNDER ACTIVE DEVELOPMENT! Bugs expected...**
 
 # Preview
 This is what the program does to your OLED screen
