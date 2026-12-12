@@ -47,6 +47,7 @@ cd rambrain-gg
 
 Update program:
 ```
+cd rambrain-gg
 git pull
 ```
 
