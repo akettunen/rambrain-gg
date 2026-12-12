@@ -16,7 +16,7 @@ RAM 52% 16.1/31
 ```
 <img width="720" height="540" alt="preview" src="https://github.com/akettunen/rambrain-gg/blob/main/preview.png?raw=true" />
 
-# Requirments & Installation
+# Requirments, Installation, Updating
 Requirments: [Python](https://www.python.org/), [requests](https://pypi.org/project/requests/), [psutil](https://pypi.org/project/psutil/), [Git](https://git-scm.com/install/windows)
 
 Install [Python](https://www.python.org/) using winget:'
@@ -24,7 +24,7 @@ Install [Python](https://www.python.org/) using winget:'
 winget install Python.Python.3.13
 ```
 
-Install [requests](https://pypi.org/project/requests/) & [psutil](https://pypi.org/project/psutil/) using [pip](https://pypi.org/project/pip/)
+Install [requests](https://pypi.org/project/requests/) & [psutil](https://pypi.org/project/psutil/) using [pip](https://pypi.org/project/pip/):
 ```
 pip install requests psutil
 ```
@@ -33,11 +33,16 @@ Install [Git](https://git-scm.com/install/windows) using winget:
 winget install --id Git.Git -e --source winget
 ```
 
-Install and test
+Install and test:
 ```
 git clone https://github.com/akettunen/rambrain-gg.git
 cd rambrain-gg
 .\main.py
+```
+
+Update program:
+```
+git pull
 ```
 
 Other way to test after installation
