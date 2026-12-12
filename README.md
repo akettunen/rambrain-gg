@@ -18,7 +18,12 @@ RAM 52% 16.1/31
 <img width="720" height="540" alt="preview" src="https://github.com/user-attachments/assets/d6b567a6-7d13-46bc-b0e3-574ed9ba96a2" />
 
 # Requirments & Installation
-Requirments: [requests](https://pypi.org/project/requests/), [psutil](https://pypi.org/project/psutil/), [Git](https://git-scm.com/install/windows)
+Requirments: [Python](https://www.python.org/), [requests](https://pypi.org/project/requests/), [psutil](https://pypi.org/project/psutil/), [Git](https://git-scm.com/install/windows)
+
+Install [Python](https://www.python.org/) using winget:'
+```
+winget install Python.Python.3.13
+```
 
 Install [requests](https://pypi.org/project/requests/) & [psutil](https://pypi.org/project/psutil/) using [pip](https://pypi.org/project/pip/)
 ```
