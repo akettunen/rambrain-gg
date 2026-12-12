@@ -6,8 +6,7 @@
 
 # Supported
 + [Windows](http://windows.com/)
-+ [MacOS](https://apple.com/macos)
-+ **[Linux](https://en.wikipedia.org/wiki/Linux) no offical support!**
++ [MacOS](https://apple.com/macos) Should work with SteelSeries GG app...
 
 # Preview
 This is what the program does to your OLED screen
