@@ -1,7 +1,7 @@
 # COPYRIGHT (C) akettunen 2026
 import json, os, sys, time, requests, psutil
 
-display = "RAM_USG"
+display = "RamBrain"
 
 def get_base():
     if sys.platform == "win32":
@@ -16,7 +16,7 @@ def post(base, endpoint, data):
 def setup(base):
     post(base, "/game_metadata", {
         "game": display,
-        "game_display_name": "RAM usage",
+        "game_display_name": "RamBrain",
         "developer": "Me",
         "deinitialize_timer_length_ms": 60000
     })
